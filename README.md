@@ -147,10 +147,3 @@ raw_data = pd.read_csv("credit_risk_dataset.csv")
 - Add probability calibration (`calibration_curve`) and model explainability (SHAP).
 - Package the pipeline into reusable scripts and add unit tests.
 
-## License
-
-This project is released under the MIT License. Feel free to use and adapt it.
-
-## Author
-
-**Your Name** – [GitHub](https://github.com/<your-username>) · [LinkedIn](https://www.linkedin.com/in/<your-profile>)
