@@ -1,14 +1,12 @@
 # Probability of Default (PD) Analysis – Credit Risk Modelling
 
-![Python](https://img.shields.io/badge/Python-3.9%2B-blue)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange)
-![XGBoost](https://img.shields.io/badge/XGBoost-Gradient%20Boosting-green)
-![Notebook](https://img.shields.io/badge/Jupyter-Notebook-F37626)
+
 
 An end-to-end credit risk project that builds and compares **Logistic Regression** and **Gradient Boosted Trees (XGBoost)** to estimate the **Probability of Default (PD)** of loan applicants. It covers data exploration, cleaning, modelling, evaluation, threshold selection, expected-loss estimation, cross-validation, and handling class imbalance.
 
 ---
 
+**Code:** [`PD_Analysis_Credit_Risk.ipynb`](https://colab.research.google.com/drive/1-TgTl64CuOTh9zPbBrRjviXYWWXIojE7?usp=sharing)
 ## Table of Contents
 
 - [Project Overview](#project-overview)
